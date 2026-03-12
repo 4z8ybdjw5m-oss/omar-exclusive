@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR Exclusive - Parfums Homme</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ajout d'un style temporaire pour le fond blanc des images (à déplacer dans styles.css plus tard) -->
+    <style>
+        /* Style temporaire - à intégrer dans styles.css */
+        .product-image {
+            background-color: #ffffff !important;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 280px;
+            overflow: hidden;
+        }
+        .product-image img {
+            width: auto;
+            height: auto;
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>OMAR Exclusive</h1>
+            <span>Parfums de Luxe</span>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parfums.html">Nos Parfums</a></li>
+            <li><a href="homme.html" class="active">Homme</a></li>
+            <li><a href="femme.html">Femme</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="cart-link">Panier <span id="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Bandeau défilant -->
+    <div class="banners">
+        <div class="banner-content">
+            <span><i>📦</i> Livraison gratuite dès 25 000 FCFA</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 2 achetés = 1 échantillon offert</span>
+            <span><i>⭐</i> +500 clients satisfaits au Sénégal</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <section class="page-header">
+        <h2>Collection Homme</h2>
+        <p>Des fragrances puissantes et charismatiques</p>
+    </section>
+
+    <!-- Grille des produits Homme avec PHOTOS à la place des emojis -->
+    <div class="products-grid">
+        <!-- Oud Royal -->
+        <div class="product-card">
+            <span class="product-badge">Best-seller</span>
+            <div class="product-image">
+                <img src="C:\Users\sarro\OneDrive\Desktop\omar collection\images\baccaratrouge540.jpg.jpg" alt="Oud Royal" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Oud Royal</h4>
+                <p class="product-description">Un parfum boisé et épicé aux notes d'oud, de safran et de rose. Intense et captivant.</p>
+                <div class="product-price">35 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Oud Royal', 35000, 'Homme', '🌹')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Santal Noir -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="C:\Users\sarro\OneDrive\Desktop\omar collection\images\Indulge in the rich, addictive warmth of Lattafa….jpg" alt="Santal Noir" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Santal Noir</h4>
+                <p class="product-description">Notes boisées de santal, cèdre et cuir. Un parfum puissant et masculin.</p>
+                <div class="product-price">40 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Santal Noir', 40000, 'Homme', '🪵')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Épice Rare -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="C:\Users\sarro\OneDrive\Desktop\omar collection\images\Looking for something different_ Try Scent of….jpg" alt="Épice Rare" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Épice Rare</h4>
+                <p class="product-description">Mélange épicé de poivre, cannelle et musc. Une fragrance chaleureuse.</p>
+                <div class="product-price">38 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Épice Rare', 38000, 'Homme', '🌶️')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Bois de Cèdre -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="C:\Users\sarro\OneDrive\Desktop\omar collection\images\Grand Soir is liquid gold energy — bold, glowing….jpg" alt="Bois de Cèdre" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Bois de Cèdre</h4>
+                <p class="product-description">Notes boisées de cèdre, vétiver et bergamote. Frais et élégant.</p>
+                <div class="product-price">36 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Bois de Cèdre', 36000, 'Homme', '🌲')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Cuir Intense -->
+        <div class="product-card">
+            <span class="product-badge">Nouveau</span>
+            <div class="product-image">
+                <img src="images/cuir-intense.jpg" alt="Cuir Intense" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Cuir Intense</h4>
+                <p class="product-description">Un parfum cuiré avec des notes de tabac et de whisky. Audacieux.</p>
+                <div class="product-price">44 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Cuir Intense', 44000, 'Homme', '⚡')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Agrumes & Menthe -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/agrumes-menthe.jpg" alt="Agrumes & Menthe" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Agrumes & Menthe</h4>
+                <p class="product-description">Notes fraîches de citron, menthe et gingembre. Tonique et revigorant.</p>
+                <div class="product-price">34 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Agrumes & Menthe', 34000, 'Homme', '🍋')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OMAR Exclusive</h4>
+                <p>Votre destination pour des parfums d'exception au Sénégal.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">📷</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><i>→</i> <a href="index.html">Accueil</a></li>
+                    <li><i>→</i> <a href="parfums.html">Tous les parfums</a></li>
+                    <li><i>→</i> <a href="panier.html">Mon panier</a></li>
+                    <li><i>→</i> <a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i>📍</i> Zac Mbao, Dakar</p>
+                <p><i>📞</i> +221 70 496 30 17</p>
+                <p><i>✉️</i> contact@omar-exclusive.sn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OMAR Exclusive - Tous droits réservés.</p>
+        </div>
+    </footer>
+    <!-- ===== PANIER FLOTTANT ===== -->
+<div class="floating-cart" onclick="window.location.href='panier.html'">
+    <div class="floating-cart-icon">🛒</div>
+    <div class="floating-cart-count" id="floating-cart-count">0</div>
+    <div class="floating-cart-total" id="floating-cart-total">0 FCFA</div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

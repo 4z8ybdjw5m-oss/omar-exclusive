@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR Exclusive - Accueil | Parfums de Luxe</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Style temporaire pour le fond blanc (à déplacer dans styles.css) -->
+    <style>
+        .product-image {
+            background-color: #ffffff !important;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 280px;
+            overflow: hidden;
+        }
+        .product-image img {
+            width: auto;
+            height: auto;
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    
+<!-- Navigation corrigée -->
+<nav class="navbar">
+    <div class="logo">
+        <h1>OMAR Exclusive</h1>
+        <span>Parfums de Luxe</span>
+    </div>
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="parfums.html">Nos Parfums</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="panier.html" class="cart-link">Panier <span id="cart-count">0</span></a></li>
+    </ul>
+</nav>
+       
+
+    <!-- Bandeau défilant -->
+    <div class="banners">
+        <div class="banner-content">
+            <span><i>📦</i> Livraison sur</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 3 achetés = 1 offert</span>
+            <span><i>⭐</i> Votre satisfaction notre priorité</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+            <!-- Duplication pour effet infini -->
+            <span><i>📦</i> Livraison sur</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 3 achetés = 1 offert</span>
+            <span><i>⭐</i> Votre satisfaction notre priorité</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Révélez votre élégance avec OMAR Exclusive</h2>
+        <p>Découvrez notre collection premium de parfums d'exception, des senteurs uniques qui laisseront une empreinte inoubliable.</p>
+        <div class="hero-buttons">
+            <a href="parfums.html" class="cta-button">Découvrir tous nos parfums</a>
+        </div>
+    </section>
+
+    <!-- Section Découverte Homme/Femme -->
+    <section class="discovery-section">
+        <div class="section-title">
+            <h3>Explorez nos collections</h3>
+            <p>Sélectionnez votre univers olfactif</p>
+        </div>
+        <div class="discovery-cards">
+            <a href="homme.html" class="discovery-card homme">
+                <div class="discovery-icon">👔</div>
+                <h4>Collection Homme</h4>
+                <p>Des fragrances boisées, épicées et puissantes</p>
+                <span class="discovery-link">Découvrir →</span>
+            </a>
+            <a href="femme.html" class="discovery-card femme">
+                <div class="discovery-icon">👗</div>
+                <h4>Collection Femme</h4>
+                <p>Des senteurs florales, fruitées et élégantes</p>
+                <span class="discovery-link">Découvrir →</span>
+            </a>
+        </div>
+    </section>
+        <!-- Aperçu produits avec PHOTOS -->
+    <section class="preview-products">
+        <div class="section-title">
+            <h3>Nos Parfums Vedettes</h3>
+            <p>Les fragrances les plus appréciées de notre collection</p>
+        </div>
+        <div class="preview-grid">
+            <!-- Oud Royal -->
+            <div class="preview-card">
+                <div class="product-image">
+                    <img src="images/oud-royal.jpg" alt="Oud Royal" loading="lazy">
+                </div>
+                <h4>Oud Royal</h4>
+                <p class="preview-category">Homme</p>
+                <p class="preview-price">35 000 FCFA</p>
+            </div>
+            
+            <!-- Nuit de Luxe -->
+            <div class="preview-card">
+                <div class="product-image">
+                    <img src="images/nuit-de-luxe.jpg" alt="Nuit de Luxe" loading="lazy">
+                </div>
+                <h4>Nuit de Luxe</h4>
+                <p class="preview-category">Femme</p>
+                <p class="preview-price">42 000 FCFA</p>
+            </div>
+            
+            <!-- Océan Bleu -->
+            <div class="preview-card">
+                <div class="product-image">
+                    <img src="images/ocean-bleu.jpg" alt="Océan Bleu" loading="lazy">
+                </div>
+                <h4>Océan Bleu</h4>
+                <p class="preview-category">Unisexe</p>
+                <p class="preview-price">38 000 FCFA</p>
+            </div>
+        </div>
+        <div class="view-all">
+            <a href="parfums.html" class="view-all-btn">Voir tous les parfums →</a>
+        </div>
+    </section>
+
+
+    <!-- Features -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎊</div>
+                <h4>Ingrédients Prestigieux</h4>
+                <p>Des matières premières rares et nobles pour des parfums d'exception</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h4>Livraison Express</h4>
+                <p>Réception de votre commande en 24h à Dakar et 48h en région</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">✨</div>
+                <h4>Satisfait ou Remboursé</h4>
+                <p>15 jours pour tester, si vous n'aimez pas, on vous rembourse</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OMAR Exclusive</h4>
+                <p>Votre destination pour des parfums d'exception au Sénégal. Des fragrances uniques pour hommes et femmes.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">📷</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><i>→</i> <a href="index.html">Accueil</a></li>
+                    <li><i>→</i> <a href="parfums.html">Tous les parfums</a></li>
+                    <li><i>→</i> <a href="homme.html">Parfums homme</a></li>
+                    <li><i>→</i> <a href="femme.html">Parfums femme</a></li>
+                    <li><i>→</i> <a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i>📍</i> Zac Mbao, Dakar</p>
+                <p><i>📞</i> +221 70 496 30 17</p>
+                <p><i>✉️</i> contact@omar-exclusive.sn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OMAR Exclusive - Tous droits réservés. Parfums de luxe au Sénégal.</p>
+        </div>
+    </footer>
+
+    <!-- ===== PANIER FLOTTANT AJOUTÉ ICI ===== -->
+    <div class="floating-cart" onclick="window.location.href='panier.html'">
+        <div class="floating-cart-icon">🛒</div>
+        <div class="floating-cart-count" id="floating-cart-count">0</div>
+        <div class="floating-cart-total" id="floating-cart-total">0 FCFA</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

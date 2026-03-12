@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR Exclusive - Parfums Femme</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Style temporaire pour le fond blanc (à déplacer dans styles.css) -->
+    <style>
+        .product-image {
+            background-color: #ffffff !important;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 280px;
+            overflow: hidden;
+        }
+        .product-image img {
+            width: auto;
+            height: auto;
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>OMAR Exclusive</h1>
+            <span>Parfums de Luxe</span>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parfums.html">Nos Parfums</a></li>
+            <li><a href="homme.html">Homme</a></li>
+            <li><a href="femme.html" class="active">Femme</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="cart-link">Panier <span id="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Bandeau défilant -->
+    <div class="banners">
+        <div class="banner-content">
+            <span><i>📦</i> Livraison gratuite dès 25 000 FCFA</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 2 achetés = 1 échantillon offert</span>
+            <span><i>⭐</i> +500 clients satisfaits au Sénégal</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <section class="page-header">
+        <h2>Collection Femme</h2>
+        <p>Des fragrances élégantes et raffinées</p>
+    </section>
+
+    <!-- Grille des produits Femme avec PHOTOS -->
+    <div class="products-grid">
+        <!-- Nuit de Luxe -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/nuit-de-luxe.jpg" alt="Nuit de Luxe" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Nuit de Luxe</h4>
+                <p class="product-description">Un mélange sophistiqué de jasmin, de vanille et de bois de santal. Élégant et raffiné.</p>
+                <div class="product-price">42 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Nuit de Luxe', 42000, 'Femme', '🌸')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Rose Éternelle -->
+        <div class="product-card">
+            <span class="product-badge">Nouveau</span>
+            <div class="product-image">
+                <img src="images/rose-eternelle.jpg" alt="Rose Éternelle" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Rose Éternelle</h4>
+                <p class="product-description">Un bouquet de roses fraîches, de pivoine et de musc blanc. Romantique.</p>
+                <div class="product-price">45 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Rose Éternelle', 45000, 'Femme', '🌹')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Citron Doré -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/citron-dore.jpg" alt="Citron Doré" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Citron Doré</h4>
+                <p class="product-description">Notes pétillantes de citron, de bergamote et de fleur d'oranger. Frais et lumineux.</p>
+                <div class="product-price">32 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Citron Doré', 32000, 'Femme', '🍊')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Jasmin d'Orient -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/jasmin-orient.jpg" alt="Jasmin d'Orient" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Jasmin d'Orient</h4>
+                <p class="product-description">Notes enivrantes de jasmin, de fleur d'oranger et de miel. Sensuel.</p>
+                <div class="product-price">43 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Jasmin d\'Orient', 43000, 'Femme', '🌼')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Fraise Gourmande -->
+        <div class="product-card">
+            <span class="product-badge">Best-seller</span>
+            <div class="product-image">
+                <img src="images/fraise-gourmande.jpg" alt="Fraise Gourmande" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Fraise Gourmande</h4>
+                <p class="product-description">Un délice fruité de fraise, de framboise et de vanille. Gourmand et joyeux.</p>
+                <div class="product-price">37 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Fraise Gourmande', 37000, 'Femme', '🍓')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+        <div class="product-card">
+            <span class="product-badge">Best-seller</span>
+            <div class="product-image">
+                <img src="images/fraise-gourmande.jpg" alt="Fraise Gourmande" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Fraise Gourmande</h4>
+                <p class="product-description">Un délice fruité de fraise, de framboise et de vanille. Gourmand et joyeux.</p>
+                <div class="product-price">37 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Fraise Gourmande', 37000, 'Femme', '🍓')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Pivoine Céleste -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/pivoine-celeste.jpg" alt="Pivoine Céleste" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Pivoine Céleste</h4>
+                <p class="product-description">Notes délicates de pivoine, de litchi et de musc blanc. Frais et aérien.</p>
+                <div class="product-price">39 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Pivoine Céleste', 39000, 'Femme', '🌸')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OMAR Exclusive</h4>
+                <p>Votre destination pour des parfums d'exception au Sénégal.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">📷</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><i>→</i> <a href="index.html">Accueil</a></li>
+                    <li><i>→</i> <a href="parfums.html">Tous les parfums</a></li>
+                    <li><i>→</i> <a href="homme.html">Parfums homme</a></li>
+                    <li><i>→</i> <a href="femme.html">Parfums femme</a></li>
+                    <li><i>→</i> <a href="panier.html">Mon panier</a></li>
+                    <li><i>→</i> <a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i>📍</i> Zac Mbao, Dakar</p>
+                <p><i>📞</i> +221 70 496 30 17</p>
+                <p><i>✉️</i> contact@omar-exclusive.sn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OMAR Exclusive - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- ===== PANIER FLOTTANT ===== -->
+    <div class="floating-cart" onclick="window.location.href='panier.html'">
+        <div class="floating-cart-icon">🛒</div>
+        <div class="floating-cart-count" id="floating-cart-count">0</div>
+        <div class="floating-cart-total" id="floating-cart-total">0 FCFA</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

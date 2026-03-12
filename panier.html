@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR Exclusive - Mon Panier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>OMAR Exclusive</h1>
+            <span>Parfums de Luxe</span>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parfums.html">Nos Parfums</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="active" id="cart-link">Panier (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <!-- Bandeau défilant -->
+    <div class="banners">
+        <div class="banner-content">
+            <span><i>📦</i> Livraison gratuite dès 25 000 FCFA</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 2 achetés = 1 échantillon offert</span>
+            <span><i>⭐</i> +500 clients satisfaits au Sénégal</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+        </div>
+    </div>
+
+    <!-- Header Panier -->
+    <section class="page-header">
+        <h2>Votre Panier</h2>
+        <p>Récapitulez votre commande avant de valider</p>
+    </section>
+
+    <!-- Contenu du panier -->
+    <div class="cart-container">
+        <div class="cart-items" id="cart-items">
+            <!-- Les articles du panier seront insérés ici par JavaScript -->
+        </div>
+
+        <!-- ===== FORMULAIRE CLIENT WAVE AJOUTÉ ICI ===== -->
+        <div class="client-info-form">
+            <h3>📋 Informations de livraison</h3>
+            <form id="commandeForm" onsubmit="event.preventDefault(); validerCommande();">
+                <div class="form-group">
+                    <label for="nom-client">Nom *</label>
+                    <input type="text" id="nom-client" required placeholder="Votre nom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="prenom-client">Prénom *</label>
+                    <input type="text" id="prenom-client" required placeholder="Votre prénom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="adresse-client">Adresse de livraison *</label>
+                    <textarea id="adresse-client" required placeholder="Votre adresse complète (quartier, ville, etc.)" rows="3"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="telephone-client">Téléphone *</label>
+                    <input type="tel" id="telephone-client" required placeholder="77 123 45 67">
+                </div>
+                
+                <button type="submit" class="checkout-btn wave-btn">
+                    <span>💳</span> Payer avec Wave et commander
+                </button>
+            </form>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Récapitulatif</h3>
+            <div class="summary-line">
+                <span>Sous-total</span>
+                <span id="subtotal">0 FCFA</span>
+            </div>
+            <div class="summary-line">
+                <span>Livraison</span>
+                <span id="shipping">Gratuite</span>
+            </div>
+            <div class="summary-line total">
+                <span>Total</span>
+                <span id="total">0 FCFA</span>
+            </div>
+            
+            <div class="delivery-info">
+                <p><i>📦</i> Livraison gratuite dès 25 000 FCFA</p>
+                <p><i>🎁</i> 2 produits achetés = 1 échantillon offert</p>
+            </div>
+
+            <button class="checkout-btn" id="checkout-btn" onclick="commanderPanier()">
+                <span>📱</span> Commander sur WhatsApp
+            </button>
+            
+            <button class="continue-shopping" onclick="window.location.href='parfums.html'">
+                ← Continuer mes achats
+            </button>
+        </div>
+    </div>
+
+    <!-- Section des offres spéciales -->
+    <div class="special-offers">
+        <h3>🎁 Nos offres spéciales</h3>
+        <div class="offers-grid">
+            <div class="offer-card">
+                <span class="offer-icon">🎉</span>
+                <h4>Pack Découverte</h4>
+                <p>Achetez 3 parfums et obtenez 15% de réduction</p>
+            </div>
+            <div class="offer-card">
+                <span class="offer-icon">✨</span>
+                <h4>Coffret Cadeau</h4>
+                <p>Pour tout achat > 50 000 FCFA, coffret offert</p>
+                <button class="checkout-btn" onclick="commanderPanier()">
+                    <span>📱</span> Commander sur WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OMAR Exclusive</h4>
+                <p>Votre destination pour des parfums d'exception au Sénégal.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">📷</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><i>→</i> <a href="index.html">Accueil</a></li>
+                    <li><i>→</i> <a href="parfums.html">Tous les parfums</a></li>
+                    <li><i>→</i> <a href="homme.html">Parfums homme</a></li>
+                    <li><i>→</i> <a href="femme.html">Parfums femme</a></li>
+                    <li><i>→</i> <a href="panier.html">Mon panier</a></li>
+                    <li><i>→</i> <a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i>📍</i> Zac Mbao, Dakar</p>
+                <p><i>📞</i> +221 70 496 30 17</p>
+                <p><i>✉️</i> contact@omar-exclusive.sn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OMAR Exclusive - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

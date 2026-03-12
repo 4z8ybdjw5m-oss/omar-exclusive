@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR Exclusive - Tous nos parfums</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Style temporaire pour le fond blanc (à déplacer dans styles.css) -->
+    <style>
+        .product-image {
+            background-color: #ffffff !important;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 280px;
+            overflow: hidden;
+        }
+        .product-image img {
+            width: auto;
+            height: auto;
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <h1>OMAR Exclusive</h1>
+            <span>Parfums de Luxe</span>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="parfums.html" class="active">Nos Parfums</a></li>
+            <li><a href="homme.html">Homme</a></li>
+            <li><a href="femme.html">Femme</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="cart-link">Panier <span id="cart-count">0</span></a></li>
+        </ul>
+    </nav>
+
+    <!-- Bandeau défilant -->
+    <div class="banners">
+        <div class="banner-content">
+            <span><i>📦</i> Livraison gratuite dès 25 000 FCFA</span>
+            <span><i>✨</i> Parfums 100% originaux</span>
+            <span><i>🎁</i> 2 achetés = 1 échantillon offert</span>
+            <span><i>⭐</i> +500 clients satisfaits au Sénégal</span>
+            <span><i>🚚</i> Livraison rapide partout</span>
+            <span><i>💝</i> Des senteurs qui subliment</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <section class="page-header">
+        <h2>Notre Collection Complète</h2>
+        <p>Découvrez tous nos parfums d'exception</p>
+    </section>
+
+    <!-- Grille de tous les produits avec PHOTOS -->
+    <div class="products-grid">
+        <!-- Oud Royal (Homme) -->
+        <div class="product-card">
+            <span class="product-badge">Best-seller</span>
+            <div class="product-image">
+                <img src="images/oud-royal.jpg" alt="Oud Royal" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Oud Royal</h4>
+                <p class="product-description">Un parfum boisé et épicé aux notes d'oud, de safran et de rose.</p>
+                <div class="product-price">35 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Oud Royal', 35000, 'Homme', '🌹')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Santal Noir (Homme) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/santal-noir.jpg" alt="Santal Noir" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Santal Noir</h4>
+                <p class="product-description">Notes boisées de santal, cèdre et cuir.</p>
+                <div class="product-price">40 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Santal Noir', 40000, 'Homme', '🪵')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Épice Rare (Homme) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/epice-rare.jpg" alt="Épice Rare" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Homme</div>
+                <h4>Épice Rare</h4>
+                <p class="product-description">Mélange épicé de poivre, cannelle et musc.</p>
+                <div class="product-price">38 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Épice Rare', 38000, 'Homme', '🌶️')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Nuit de Luxe (Femme) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/nuit-de-luxe.jpg" alt="Nuit de Luxe" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Nuit de Luxe</h4>
+                <p class="product-description">Mélange de jasmin, vanille et bois de santal.</p>
+                <div class="product-price">42 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Nuit de Luxe', 42000, 'Femme', '🌸')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Rose Éternelle (Femme) -->
+        <div class="product-card">
+            <span class="product-badge">Nouveau</span>
+            <div class="product-image">
+                <img src="images/rose-eternelle.jpg" alt="Rose Éternelle" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Rose Éternelle</h4>
+                <p class="product-description">Bouquet de roses fraîches, pivoine et musc blanc.</p>
+                <div class="product-price">45 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Rose Éternelle', 45000, 'Femme', '🌹')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Citron Doré (Femme) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/citron-dore.jpg" alt="Citron Doré" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Femme</div>
+                <h4>Citron Doré</h4>
+                <p class="product-description">Notes de citron, bergamote et fleur d'oranger.</p>
+                <div class="product-price">32 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Citron Doré', 32000, 'Femme', '🍊')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Océan Bleu (Unisexe) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/ocean-bleu.jpg" alt="Océan Bleu" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Unisexe</div>
+                <h4>Océan Bleu</h4>
+                <p class="product-description">Fragrance fraîche et marine aux notes d'agrumes.</p>
+                <div class="product-price">38 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Océan Bleu', 38000, 'Unisexe', '🌊')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+
+        <!-- Ambre Noir (Unisexe) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/ambre-noir.jpg" alt="Ambre Noir" loading="lazy">
+            </div>
+            <div class="product-info">
+                <div class="product-category">Unisexe</div>
+                <h4>Ambre Noir</h4>
+                <p class="product-description">Parfum intense mêlant ambre, cuir et épices.</p>
+                <div class="product-price">45 000 FCFA</div>
+                <button class="buy-button" onclick="addToCart('Ambre Noir', 45000, 'Unisexe', '🌙')">
+                    <span>🛒</span> Ajouter au panier
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>OMAR Exclusive</h4>
+                <p>Votre destination pour des parfums d'exception au Sénégal.</p>
+                <div class="social-links">
+                    <a href="#">f</a>
+                    <a href="#">📷</a>
+                    <a href="#">📱</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Liens rapides</h4>
+                <ul>
+                    <li><i>→</i> <a href="index.html">Accueil</a></li>
+                    <li><i>→</i> <a href="parfums.html">Tous les parfums</a></li>
+                    <li><i>→</i> <a href="homme.html">Parfums homme</a></li>
+                    <li><i>→</i> <a href="femme.html">Parfums femme</a></li>
+                    <li><i>→</i> <a href="panier.html">Mon panier</a></li>
+                    <li><i>→</i> <a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i>📍</i> Zac Mbao, Dakar</p>
+                <p><i>📞</i> +221 70 496 30 17</p>
+                <p><i>✉️</i> contact@omar-exclusive.sn</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 OMAR Exclusive - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- ===== PANIER FLOTTANT ===== -->
+    <div class="floating-cart" onclick="window.location.href='panier.html'">
+        <div class="floating-cart-icon">🛒</div>
+        <div class="floating-cart-count" id="floating-cart-count">0</div>
+        <div class="floating-cart-total" id="floating-cart-total">0 FCFA</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
